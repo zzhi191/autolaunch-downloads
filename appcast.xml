@@ -3,6 +3,16 @@
     <channel>
         <title>AutoLaunch</title>
         <item>
+            <title>1.2.2</title>
+            <pubDate>Fri, 28 Aug 2026 21:19:37 +0800</pubDate>
+            <link>https://yijiebuyi.com/autoLaunch</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/zzhi191/autolaunch-downloads/releases/tag/v2026.08.28.2121</sparkle:fullReleaseNotesLink>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/zzhi191/autolaunch-downloads/releases/download/v2026.08.28.2121/AutoLaunch.dmg" length="1612266" type="application/octet-stream" sparkle:edSignature="nGq/TmsxtO+gYfhiGhwMqWdBCOvOkx+p01fdaab5OtuP/cbSJu7QkDIQq4VzW6Z9iQzCn3ITJAUAyjnvWFAqBA=="/>
+        </item>
+        <item>
             <title>1.2.1</title>
             <pubDate>Fri, 28 Aug 2026 21:03:57 +0800</pubDate>
             <link>https://yijiebuyi.com/autoLaunch</link>
