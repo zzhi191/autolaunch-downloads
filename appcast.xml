@@ -3,14 +3,14 @@
     <channel>
         <title>AutoLaunch</title>
         <item>
-            <title>1.2</title>
-            <pubDate>Fri, 28 Aug 2026 20:35:10 +0800</pubDate>
+            <title>1.2.1</title>
+            <pubDate>Fri, 28 Aug 2026 21:03:57 +0800</pubDate>
             <link>https://yijiebuyi.com/autoLaunch</link>
-            <sparkle:fullReleaseNotesLink>https://github.com/zzhi191/autolaunch-downloads/releases/tag/v2026.08.28.2033</sparkle:fullReleaseNotesLink>
-            <sparkle:version>3</sparkle:version>
-            <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+            <sparkle:fullReleaseNotesLink>https://github.com/zzhi191/autolaunch-downloads/releases/tag/v2026.08.28.2103</sparkle:fullReleaseNotesLink>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/zzhi191/autolaunch-downloads/releases/download/v2026.08.28.2033/AutoLaunch.dmg" length="1612248" type="application/octet-stream" sparkle:edSignature="1e9CMtw2Forsnbk3HoGgDKTZ44X6CE2v3mtOV7r+nukLUwxPd9gTZeKCkAcqNtdBMzZe4GiANgbKOpGJTx2FDQ=="/>
+            <enclosure url="https://github.com/zzhi191/autolaunch-downloads/releases/download/v2026.08.28.2103/AutoLaunch.dmg" length="1612257" type="application/octet-stream" sparkle:edSignature="Z4WF1RfEWrLtnymsY27HH7zighp0ByW5FRCTOeB2GDufPzZQntQAx5mCtYtBD0dux1gU+xf7ngualjdJeGFBCg=="/>
         </item>
     </channel>
 </rss>
