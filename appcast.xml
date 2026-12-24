@@ -3,6 +3,17 @@
     <channel>
         <title>AutoLaunch</title>
         <item>
+            <title>1.2.3</title>
+            <pubDate>Thu, 24 Dec 2026 10:07:24 +0800</pubDate>
+            <link>https://yijiebuyi.com/autoLaunch/</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/zzhi191/autolaunch-downloads/releases/tag/v2026.12.24.1007</sparkle:fullReleaseNotesLink>
+            <description>内部测试包，未获 Apple 公证。应用名称跟随系统语言显示，保留原名搜索。</description>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>1.2.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/zzhi191/autolaunch-downloads/releases/download/v2026.12.24.1007/AutoLaunch.dmg" length="1619576" type="application/octet-stream" sparkle:edSignature="S2QWOo3JGzKZX91UXLcccaZk8XrM0m8uM+L9lKdZE06cjah0E5gFb3HUcFfpzviJIRJaFWCUg3HqGy0lxb+1Bg=="/>
+        </item>
+        <item>
             <title>1.2.2</title>
             <pubDate>Fri, 28 Aug 2026 21:19:37 +0800</pubDate>
             <link>https://yijiebuyi.com/autoLaunch</link>
